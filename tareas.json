@@ -1,0 +1,46 @@
+[
+    {
+        "descripcion": "estudiar python",
+        "completada": true
+    },
+    {
+        "descripcion": "organizar reunion",
+        "completada": false
+    },
+    {
+        "descripcion": "hacer inventario",
+        "completada": false
+    },
+    {
+        "descripcion": "estudiar",
+        "completada": true
+    },
+    {
+        "descripcion": "organizar archivos",
+        "completada": false
+    },
+    {
+        "descripcion": "hacer la tarea",
+        "completada": false
+    },
+    {
+        "descripcion": "estudiar",
+        "completada": true
+    },
+    {
+        "descripcion": "estudiar",
+        "completada": true
+    },
+    {
+        "descripcion": "comprar cosas",
+        "completada": false
+    },
+    {
+        "descripcion": "estudiar",
+        "completada": true
+    },
+    {
+        "descripcion": "estudiar",
+        "completada": true
+    }
+]
